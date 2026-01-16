@@ -5,7 +5,9 @@ import time
 
 # =================CONFIGURATION DEMO=================
 # Le fichier annoté généré par main.py
-DEMO_VIDEO_FILE = "output/annotated_CAMERA_HALL_PORTE_GAUCHE.mp4" 
+#DEMO_VIDEO_FILE = "output/annotated_CAMERA_HALL_PORTE_GAUCHE.mp4"
+#DEMO_VIDEO_FILE ="output/annotated_CAMERA_DEVANTURE_PORTE_ENTREE.mp4"
+DEMO_VIDEO_FILE ="output/annotated_CAMERA_ESCALIER_DEBUT_COULOIR_GAUCHE.mp4" 
 TARGET_FPS = 30 # Pour forcer la fluidité si nécessaire
 # ====================================================
 

@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Project Specific - Heavy Files
+# Exclusion des modèles YOLO téléchargés automatiquement
+yolov8*.pt
+
+# Exclusion des vidéos sources (l'utilisateur doit les fournir ou les télécharger)
+video/*.mp4
+video/*.avi
+video/*.mov
+video/*.mkv
+# Garder le dossier video vide (astuce git)
+# !video/.gitkeep 
+
+# Exclusion des résultats générés
+output/
